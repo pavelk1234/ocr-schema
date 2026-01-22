@@ -1,0 +1,145 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ocrsolutions.com/#website",
+      "url": "https://ocrsolutions.com",
+      "name": "OCR Solutions",
+      "publisher": {
+        "@id": "https://ocrsolutions.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ocrsolutions.com/#app-idmax",
+      "name": "IDMax",
+      "url": "https://ocrsolutions.com/software/idmax",
+      "applicationCategory": "BusinessApplication",
+      "description": "Advanced ID reading and verification software for driver's licenses, passports, and identification documents.",
+      "operatingSystem": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "provider": {
+        "@id": "https://ocrsolutions.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ocrsolutions.com/contact"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ocrsolutions.com/#app-capturemax",
+      "name": "CaptureMax",
+      "url": "https://ocrsolutions.com/software/capturemax",
+      "applicationCategory": "BusinessApplication",
+      "description": "Mobile and cloud-based ID scanning solution for real-time identity verification.",
+      "operatingSystem": [
+        "Android",
+        "iOS",
+        "Cloud"
+      ],
+      "provider": {
+        "@id": "https://ocrsolutions.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ocrsolutions.com/contact"
+      },
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.ocrsolutions.capturemax"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ocrsolutions.com/#app-scan2web",
+      "name": "Scan2Web",
+      "url": "https://ocrsolutions.com/software/scan2web",
+      "applicationCategory": "BusinessApplication",
+      "description": "Web-based document scanning and data capture solution.",
+      "operatingSystem": [
+        "Web Browser",
+        "Cloud"
+      ],
+      "provider": {
+        "@id": "https://ocrsolutions.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ocrsolutions.com/contact"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://ocrsolutions.com/#app-virtualscan",
+      "name": "VirtualScan",
+      "url": "https://ocrsolutions.com/software/virtualscan",
+      "applicationCategory": "BusinessApplication",
+      "description": "Remote scanning software for accessing scanners over networks and cloud environments.",
+      "operatingSystem": [
+        "Windows",
+        "Cloud"
+      ],
+      "provider": {
+        "@id": "https://ocrsolutions.com/#organization"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ocrsolutions.com/contact"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ocrsolutions.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How does OCR software handle low-quality or faxed medical claims?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "OCR Solutions utilizes advanced image pre-processing algorithms to restore low-quality faxed medical claims. By applying automated despeckling, deskewing, and artifact removal filters, the engine isolates text from transmission noise and fax headers. This process recovers data from standard 200 DPI black-and-white faxes, significantly reducing the need for manual keying on legacy healthcare inputs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you automate data extraction for UB-04 and CMS-1500 forms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, OCR Solutions processes UB-04 and CMS-1500 forms using fixed-coordinate template definitions rather than generic text recognition. This approach achieves 99% accuracy on field-specific data like NPI numbers and ICD-10 codes. Integrated logic engines automatically validate line-item math and provider data against external registries, ensuring claim integrity prior to adjudication."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is \"Red Dropout\" in OCR and why is it critical for medical forms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Red dropout is a specialized optical character recognition technique that eliminates the red background grid found on standard medical forms like the CMS-1500. By \"dropping\" the background color during the scan, the engine isolates the black handwritten or typed data, removing noise interference. This increases character recognition accuracy to over 99% on structured forms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is cloud-based OCR software HIPAA compliant?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, cloud OCR is HIPAA compliant when deployed on SOC 2 Type II certified infrastructure. OCR Solutions secures Protected Health Information (PHI) using end-to-end encryption during transmission and processing. We execute comprehensive Business Associate Agreements (BAAs) and implement strict data retention policies, ensuring patient data is processed securely without unauthorized permanent storage."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the ROI of automating medical claims processing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Automating medical claims processing reduces operational costs by up to 70% compared to manual keying. While human data entry averages 5-10 minutes per complex UB-04 form, Intelligent Document Processing (IDP) extracts and validates the same data in under 60 seconds. This efficiency enables healthcare organizations to scale volume without adding headcount, typically achieving ROI in 3 to 6 months."
+          }
+        }
+      ]
+    }
+  ]
+}

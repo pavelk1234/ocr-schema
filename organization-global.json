@@ -1,0 +1,246 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Organization",
+    "Corporation"
+  ],
+  "@id": "https://ocrsolutions.com/#organization",
+  "name": "OCR Solutions",
+  "legalName": "OCR Solutions, Inc.",
+  "alternateName": "OCR Solutions Inc",
+  "foundingDate": "2004-01-01",
+  "url": "https://ocrsolutions.com",
+  "logo": "https://cdn.prod.website-files.com/6877639c016da2c31ca73c2a/687936688744a56eb8a361c3_image%2055.avif",
+  "disambiguatingDescription": "OCR Solutions, Inc. (Madeira Beach, FL) — document imaging & ID data capture software company (not a generic 'OCR solutions' term).",
+  "sameAs": [
+    "https://www.facebook.com/imagingexperts/",
+    "https://www.instagram.com/ocr.solutions/",
+    "https://x.com/ocrsolutions",
+    "https://www.linkedin.com/company/ocr-solutions-inc./?originalSubdomain=br",
+    "https://www.youtube.com/@ocr-solutions",
+    "https://www.google.com/maps/place/OCR+Solutions,+Inc./@27.8044071,-82.8031825,17z/data=!3m1!4b1!4m6!3m5!1s0x88e77f2a35af3d2b:0x689606504da9688d!8m2!3d27.8044071!4d-82.8031825!16s%2Fg%2F11cnp3kjx7",
+    "https://www.crunchbase.com/organization/ocr-solutions",
+    "https://www.casinovendors.com/vendor/ocr-solutions-inc/"
+  ],
+  "subjectOf": [
+    {
+      "@type": "CreativeWork",
+      "name": "Authority Magazine interview with Eyal Barsky (OCR Solutions)",
+      "url": "https://medium.com/authority-magazine/eyal-barsky-of-ocr-solutions-on-how-to-use-digital-transformation-to-take-your-company-to-the-next-901de78c8af6"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Canadian Underwriter issue (PDF) quoting OCR Solutions leadership",
+      "url": "https://media.canadianunderwriter.ca/uploads/2019/07/CU-20190701_Regular-Issue.pdf",
+      "fileFormat": "application/pdf"
+    }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-727-202-9335",
+    "contactType": "customer service",
+    "email": "contact@ocrsolutions.com",
+    "areaServed": "US",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "150 153rd Ave, Suite 200",
+    "addressLocality": "Madeira Beach",
+    "addressRegion": "FL",
+    "postalCode": "33708",
+    "addressCountry": "US"
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Eyal Barsky",
+    "jobTitle": "CEO",
+    "description": "Founder and driving force behind OCR Solutions, leading innovation in imaging technology, ID capture, and face recognition."
+  },
+  "employee": [
+    {
+      "@type": "Person",
+      "name": "Leandro Sapiro",
+      "jobTitle": "COO",
+      "description": "Oversees implementations, partnerships, and product development with 15+ years in technology and healthcare automation."
+    },
+    {
+      "@type": "Person",
+      "name": "Dmitry Slugin",
+      "jobTitle": "Vice President of Programming",
+      "description": "Leads software engineering with cross-platform expertise and mission-critical development projects."
+    }
+  ],
+  "description": "OCR Solutions automates document and data processing so businesses move faster, reduce errors, and stay compliant.",
+  "award": "Trusted by over 500 clients to process over 5 million documents per month with 99% accuracy",
+  "image": [
+    "https://cdn.prod.website-files.com/6877639c016da2c31ca73c2a/68a48156782597e36814d193_04202acdf98fb40861eaa021733bdcf7_OCR.svg",
+    "https://cdn.prod.website-files.com/6877639c016da2c31ca73c2a/687936688744a56eb8a361c3_image%2055.avif"
+  ],
+  "owns": [
+    {
+      "@id": "https://ocrsolutions.com/#app-idmax"
+    },
+    {
+      "@id": "https://ocrsolutions.com/#app-capturemax"
+    },
+    {
+      "@id": "https://ocrsolutions.com/#app-scan2web"
+    },
+    {
+      "@id": "https://ocrsolutions.com/#app-virtualscan"
+    }
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "OCR Solutions Software and Services",
+    "itemListElement": [
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Medical Claims OCR",
+          "description": "Capture and process healthcare claims data with high-accuracy OCR.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "AP Automation",
+          "description": "Automate invoice capture and entry to reduce errors and speed up workflows.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "ID Reading",
+          "description": "Scan, extract, and validate data from driver's licenses and IDs.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "ID Cloud",
+          "description": "Secure cloud storage and management for ID data with controlled access.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Document Reading",
+          "description": "Extract key data from forms, contracts, and scanned documents.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Barcode Reading",
+          "description": "Fast, reliable barcode decoding, even from low-quality scans.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Face Recognition",
+          "description": "Identity verification with robust, high-accuracy face matching.",
+          "provider": {
+            "@type": "Organization",
+            "name": "OCR Solutions"
+          },
+          "areaServed": "US",
+          "potentialAction": {
+            "@type": "QuoteAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://ocrsolutions.com/contact"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://ocrsolutions.com"
+  }
+}
